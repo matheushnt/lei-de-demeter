@@ -1,0 +1,16 @@
+{
+    "version": "1.0.0",
+    "name": "matheusdev/lei-de-demeter",
+    "authors": [
+        {
+            "name": "Matheus Henrique",
+            "email": "matheushnt.dev@gmail.com"
+        }
+    ],
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}
