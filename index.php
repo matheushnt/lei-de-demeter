@@ -11,3 +11,4 @@ $customer = new Customer(new Wallet());
 $order = new Order($customer);
 $action = new ChargerOrderAction($order);
 $action->handle(5.5);
+echo "Order processed successfully!";

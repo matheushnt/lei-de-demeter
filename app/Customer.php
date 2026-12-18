@@ -8,8 +8,8 @@ final class Customer
     {
     }
 
-    public function getWallet(): Wallet
+    public function debitWalletBalance(float $amount): void
     {
-        return $this->wallet;
+        $this->wallet->setBalance($amount);
     }
 }

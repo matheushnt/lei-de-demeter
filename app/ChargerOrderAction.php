@@ -10,6 +10,6 @@ class ChargerOrderAction
 
     public function handle(float $amount): void
     {
-        $this->order->getCustomer()->getWallet()->debit($amount);
+        $this->order->debitWalletCustomer($amount);
     }
 }
